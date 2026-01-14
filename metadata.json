@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Project ALFAVE: Sovereign Root Dashboard",
+  "description": "An interactive technical visualization of the 'Architect CIO3175' infrastructure annexation, featuring chronological steps, hardware attestation status, and legal perimeter maps.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
